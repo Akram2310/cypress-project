@@ -3,11 +3,11 @@
 // =====================
 
 Cypress.Commands.add('openHome', () => {
-  cy.visit('/', { failOnStatusCode: false });
+  cy.visit('https://practicesoftwaretesting.com', { failOnStatusCode: false });
 });
 
 Cypress.Commands.add('navigateTo', (path) => {
-  cy.visit(path, { failOnStatusCode: false });
+  cy.visit(`https://practicesoftwaretesting.com${path}`, { failOnStatusCode: false });
 });
 
 // =====================
@@ -53,7 +53,9 @@ Cypress.Commands.add('searchProduct', (keyword) => {
 });
 
 Cypress.Commands.add('assertSearchResults', (keyword) => {
-  cy.get('body').should('contain.text', keyword);
+  cy.contains('div, li, .product, .card, body', keyword, {
+    timeout: 15000,
+  }).should('exist');
 });
 
 // =====================

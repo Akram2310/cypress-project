@@ -1,11 +1,11 @@
 // Step definitions for Practice Software Testing BDD scenarios
 import { Given, When, Then, Before, After } from '@badeball/cypress-cucumber-preprocessor';
 
-const HomePage = require('../pageObjects/HomePage');
-const ProductPage = require('../pageObjects/ProductPage');
-const CartPage = require('../pageObjects/CartPage');
-const NavigationPage = require('../pageObjects/NavigationPage');
-const PrivacyPage = require('../pageObjects/PrivacyPage');
+const HomePage = require('../pages/HomePage');
+const ProductPage = require('../pages/ProductPage');
+const CartPage = require('../pages/CartPage');
+const NavigationPage = require('../pages/NavigationPage');
+const PrivacyPage = require('../pages/PrivacyPage');
 
 let homePage;
 let productPage;
